@@ -37,17 +37,17 @@ class todolist():
         i = 0
         for row in csv_reader:
             i += 1
-            print(f"{i})title: {row['title']}\ninfo: {row['info']}\npriority: {row['priority']}")
+            print(f"{i})سربرگ: {row['title']}\nتوضیح: {row['info']}\nدرجه حساسیت: {row['priority']}")
         r_out_file.close()
 
 while True:
     print("-----------ToDoList-----------")
-    print("1)add task")
-    print("2)remove task")
-    print("3)show task")
-    print("5)exit")
+    print("1)اضافه کردن وظیفه")
+    print("2)پاک کردن وظیفه")
+    print("3)دیدن وظایف")
+    print("5)خروج")
     print("-----------ToDoList-----------")
-    num = int(input("enter number: "))
+    num = int(input("عدد وارد کنید: "))
     if num == 1:
         add_title = input("enter title:")
         add_info = input("enter info:")
@@ -57,11 +57,12 @@ while True:
         td = todolist()
         td.add_task(title, info, priority)
     if num == 2:
-        remove_title = input("enter task title for remove: ")
+        remove_title = input("سر برگ وظیفه مورد نظر را وارد کنید: ")
         td = todolist()
         td.remove_task(remove_title)
     if num == 3:
         td = todolist()
         td.show_task()
     if num == 5:
+        print("موفق باشید!")
         break
